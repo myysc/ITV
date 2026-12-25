@@ -17,8 +17,6 @@ http://180.165.56.206:4022/rtp/233.18.204.68:5140
 #EXTINF:-1,CCTV-2
 http://180.165.58.191:4022/rtp/233.18.204.68:5140
 #EXTINF:-1,CCTV-3
-http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV-3
 http://180.165.51.187:4022/rtp/233.18.204.69:5140
 #EXTINF:-1,CCTV-3
 http://180.165.56.206:4022/rtp/233.18.204.69:5140
@@ -278,8 +276,6 @@ http://180.165.51.187:4022/rtp/233.18.204.87:5140
 http://180.165.56.206:4022/rtp/233.18.204.87:5140
 #EXTINF:-1,北京卫视
 http://180.165.58.191:4022/rtp/233.18.204.87:5140
-#EXTINF:-1,天津卫视
-http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,天津卫视
 http://180.165.51.187:4022/rtp/233.18.204.97:5140
 #EXTINF:-1,天津卫视
@@ -2400,8 +2396,6 @@ https://lbds.us.ci/23865161
 http://183.207.248.71/cntv/live1/wmyx/wmyx
 #EXTINF:-1,家有购物 (720p) [Not 24/7]
 http://183.207.248.71/cntv/live1/SD-1500k-576P-jiayougw/SD-1500k-576P-jiayougw
-#EXTINF:-1,富裕综合
-http://221.209.44.174:1980/hls/1001.m3u8
 #EXTINF:-1,封神榜
 https://lbds.us.ci/29465849
 #EXTINF:-1,岷县综合频道
